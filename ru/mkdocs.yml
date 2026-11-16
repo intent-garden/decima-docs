@@ -1,0 +1,61 @@
+site_name: DECIMA-8 — детерминированная нейроморфная машина
+site_url: https://decima.rulerom.com/ru/
+theme:
+  name: material
+  language: ru
+  palette:
+    scheme: slate
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+  custom_dir: overrides
+
+plugins:
+  - search
+  - mermaid2
+
+extra_css:
+  - css/mermaid.css
+  - assets/rulerom.css
+
+extra:
+  alternate:
+    - name: Русский
+      link: https://decima.rulerom.com/ru/
+      lang: ru
+    - name: English
+      link: https://decima.rulerom.com/en/
+      lang: en
+    - name: 中文
+      link: https://decima.rulerom.com/zh/
+      lang: zh
+  analytics:
+    provider: yandex
+    property: 107008715
+
+nav:
+  - 'Главная':
+    - 'Начать здесь': index.md
+    - 'Лаборатория паттернов': pattern-lab.md
+    - 'IDE': tools/ide.md
+    - 'Benchmark': bench/index.md
+
+  - 'Архитектура v3':
+    - 'Модель тайла': arch/tiles.md
+    - 'Паттерны личности': arch/personality-patterns.md
+    - 'AGC и рабочая точка': arch/agc.md
+    - 'VSB и BUS16': arch/bus.md
+    - 'Такт runtime': arch/phase.md
+    - 'Граф допуска': arch/routing.md
+
+  - 'Архив v0.2':
+    - 'Кодекс': codex/index.md
+    - 'Контракт': CONTRACT.md
+    - 'Bake TLV': spec/bake.md
+    - 'Протокол': spec/protocol.md
+    - 'UDP Protocol': integration/udp.md
+    - 'Latch Corridor (Tier 5)': nda/latch.md
+    - 'RTL (Tier 5)': nda/rtl.md
+
+  - 'Экосистема': ecosystem.md
