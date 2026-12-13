@@ -1,0 +1,24 @@
+D8-ANALOG-A0
+x0 LUM16
+x1 LUM16
+x2 LUM16
+x3 LUM16
+x4 LUM16
+x5 LUM16
+x6 LUM16
+x7 LUM16
+
+glyph TEMPORAL8 x0 x1 x2 x3 x4 x5 x6 x7 MAX_ABS 2
+TILE glyph 18 28 37 00000000 aaaaaaa0
+TILE glyph 34 37 224 22222220 c99c9990 f00f0000 f00f2000 f00fa300 79970a80 03300070
+
+d1 DELAY glyph
+d2 DELAY d1
+d3 DELAY d2
+d4 DELAY d3
+d5 DELAY d4
+pending DELAY d5
+
+from_R LINK glyph 0 1 TO 18
+net SUB pending from_R
+confirmed RECT net

@@ -28,6 +28,9 @@ def build(destination):
     for name in ['ru/pattern-lab/index.html', 'ru/pattern-lab-app/index.html', 'ru/pattern-lab-app/app.js']:
         if not (destination / name).is_file():
             raise ValueError('Pattern laboratory missing: ' + name)
+    for name in ('index.html', 'a0/index.html', 'competition/index.html', 'two-tiles.a0'):
+        if not (destination / 'ru' / 'rulerom' / name).is_file():
+            raise ValueError('Missing RuleROM documentation: ' + name)
     (destination / 'CNAME').write_text('decima.rulerom.com\n')
     (destination / '.nojekyll').touch()
     (destination / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://decima.rulerom.com/sitemap.xml\n')
